@@ -1,0 +1,70 @@
+{
+ "id": "2026-12-02",
+ "pillar": "seasonal",
+ "feed": {
+  "kind": "reel",
+  "caption": "Long drive to see family this Christmas? 🚗\n\nNo signal on the motorway, no problem. KidPad works fully offline, so all nine activities come along for the ride: finger-painting with no mess, a clock to check how long is left, rescue callouts to answer from the back seat.\n\nNo ads popping up between services, and nothing to buy by accident.\n\nDownload it before you set off. £2.99 once, link in bio.",
+  "first_comment": "#kidpad #christmastravel #roadtripwithkids #toddleractivities #kidsapps #pretendplay #learningthroughplay #screentimedoneright #ukparents #toddlermum #playbasedlearning"
+ },
+ "reel": {
+  "scenes": [
+   {
+    "layout": "question",
+    "activity": "home",
+    "accent": "pink",
+    "emoji": "🚗",
+    "headline": "Long drive to see family this Christmas?",
+    "body": "Pack this before you go.",
+    "duration": 2.6
+   },
+   {
+    "layout": "spotlight",
+    "activity": "drawing",
+    "eyebrow": "No signal? No problem",
+    "headline": "Works <em>fully offline</em>",
+    "body": "All nine activities, from the driveway to Grandma's.",
+    "emoji": "📴",
+    "duration": 3.2
+   },
+   {
+    "layout": "spotlight",
+    "activity": "clock",
+    "eyebrow": "Clock",
+    "headline": "How long left? <em>Look together</em>",
+    "body": "A clock face and digital time side by side.",
+    "emoji": "🕰️",
+    "duration": 3.0
+   },
+   {
+    "layout": "endcard",
+    "activity": "home",
+    "headline": "KidPad",
+    "duration": 2.5
+   }
+  ]
+ },
+ "story": {
+  "slides": [
+   {
+    "layout": "question",
+    "activity": "clock",
+    "accent": "purple",
+    "emoji": "🙋",
+    "headline": "\"Are we nearly there yet?\"",
+    "body": "Sound familiar?"
+   },
+   {
+    "layout": "spotlight",
+    "activity": "clock",
+    "eyebrow": "Travel tip",
+    "headline": "Show them <em>on the clock</em>",
+    "body": "Point to where the hands will be when you arrive.",
+    "emoji": "🕰️"
+   }
+  ],
+  "alt": [
+   "Purple card with the question Are we nearly there yet? and the words Sound familiar?",
+   "KidPad Clock activity on a phone with the headline Show them on the clock"
+  ]
+ }
+}
