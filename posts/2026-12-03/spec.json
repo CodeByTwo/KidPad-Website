@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-03",
+  "pillar": "peace of mind",
+  "feed": {
+    "kind": "single",
+    "slides": [
+      {
+        "layout": "checklist",
+        "activity": "home",
+        "accent": "purple",
+        "eyebrow": "For grown-ups",
+        "headline": "You choose <em>what's on the screen</em>",
+        "bullets": [
+          "Pick which activities show",
+          "Mute all sound",
+          "Settings behind a PIN"
+        ]
+      }
+    ],
+    "caption": "Just the drawing and the clock today? You can do that.\n\nKidPad's settings let you pick which of the nine activities appear on the home screen, so you can keep things simple or match the moment. You can also mute all sound for quiet trains, waiting rooms and early mornings 🤫\n\nEverything sits behind a grown-up PIN, so little fingers can't change it back.\n\nNo ads, no accounts, nothing to buy inside. £2.99 once, link in bio.",
+    "first_comment": "#kidpad #screentimedoneright #ukparents #mumlife #kidsapps #preschoollearning #pretendplay #parentingtips #playbasedlearning #toddleractivities",
+    "alt": [
+      "Purple checklist card headed You choose what's on the screen, with ticks for pick which activities show, mute all sound and settings behind a PIN, next to the KidPad home screen on a phone"
+    ]
+  },
+  "story": {
+    "slides": [
+      {
+        "layout": "question",
+        "activity": "home",
+        "accent": "teal",
+        "emoji": "🤫",
+        "headline": "Need a quieter screen?",
+        "body": "Waiting rooms, trains, early mornings..."
+      },
+      {
+        "layout": "tip",
+        "activity": "home",
+        "accent": "purple",
+        "eyebrow": "Grown-up settings",
+        "emoji": "🔇",
+        "headline": "Shh! Mute <em>all sound</em>",
+        "body": "It's in the PIN-locked settings, along with which activities show."
+      }
+    ],
+    "alt": [
+      "Teal card asking Need a quieter screen? with the words waiting rooms, trains, early mornings",
+      "Purple tip card with a muted speaker emoji and the headline Shh! Mute all sound, found in KidPad's PIN-locked settings"
+    ]
+  }
+}
