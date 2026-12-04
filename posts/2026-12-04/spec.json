@@ -1,0 +1,70 @@
+{
+ "id": "2026-12-04",
+ "pillar": "activity spotlight",
+ "feed": {
+  "kind": "reel",
+  "caption": "Say cheese! 📸\n\nKidPad's Camera lets little photographers snap whatever catches their eye: the cat, a favourite teddy, a very close-up nose.\n\nEvery photo stays in KidPad's own gallery, not your camera roll. So no hundred blurry shots of the carpet mixed in with your holiday pictures, and nothing leaves the device.\n\nAsk them to give you a tour of their gallery afterwards. You might be surprised what they found interesting.\n\nKidPad is £2.99 once, link in bio.",
+  "first_comment": "#kidpad #pretendplay #preschoolactivities #kidsapps #toddlerlife #learningthroughplay #parentinguk #earlylearning #playideas #screentimedoneright"
+ },
+ "reel": {
+  "scenes": [
+   {
+    "layout": "question",
+    "activity": "camera",
+    "accent": "teal",
+    "emoji": "📸",
+    "headline": "Who's the family photographer?",
+    "body": "Hint: they're under four feet tall.",
+    "duration": 2.6
+   },
+   {
+    "layout": "spotlight",
+    "activity": "camera",
+    "eyebrow": "Camera",
+    "headline": "Snap the cat, <em>the teddy, the nose</em>",
+    "body": "Little hands, big ideas.",
+    "emoji": "🧸",
+    "duration": 3.0
+   },
+   {
+    "layout": "spotlight",
+    "activity": "camera",
+    "eyebrow": "Your camera roll is safe",
+    "headline": "Photos stay <em>in KidPad</em>",
+    "body": "They live in KidPad's own gallery, never your camera roll.",
+    "emoji": "🖼️",
+    "duration": 3.2
+   },
+   {
+    "layout": "endcard",
+    "activity": "home",
+    "headline": "KidPad",
+    "duration": 2.5
+   }
+  ]
+ },
+ "story": {
+  "slides": [
+   {
+    "layout": "question",
+    "activity": "camera",
+    "accent": "orange",
+    "emoji": "🤳",
+    "headline": "How many blurry photos are on your phone?",
+    "body": "Be honest."
+   },
+   {
+    "layout": "spotlight",
+    "activity": "camera",
+    "eyebrow": "Camera",
+    "headline": "Their snaps stay <em>in KidPad</em>",
+    "body": "Not in your camera roll.",
+    "emoji": "📷"
+   }
+  ],
+  "alt": [
+   "Orange card with the question How many blurry photos are on your phone? and the words Be honest.",
+   "KidPad Camera activity on a phone with the headline Their snaps stay in KidPad and the words Not in your camera roll."
+  ]
+ }
+}
