@@ -1,0 +1,101 @@
+{
+  "id": "2026-12-05",
+  "pillar": "one price",
+  "feed": {
+    "kind": "carousel",
+    "slides": [
+      {
+        "layout": "spotlight",
+        "activity": "home",
+        "accent": "yellow",
+        "eyebrow": "What £2.99 gets you",
+        "headline": "Nine activities, <em>one small price</em>",
+        "body": "Swipe to see what's inside.",
+        "emoji": "🎁"
+      },
+      {
+        "layout": "checklist",
+        "activity": "drawing",
+        "accent": "purple",
+        "eyebrow": "Make and create",
+        "headline": "Paint, snap <em>and chat</em>",
+        "bullets": [
+          "Drawing: finger-painting, no mess",
+          "Camera: their own little gallery",
+          "Phone: pretend calls only"
+        ]
+      },
+      {
+        "layout": "checklist",
+        "activity": "restaurant",
+        "accent": "orange",
+        "eyebrow": "Pretend play",
+        "headline": "Serve, travel <em>and rescue</em>",
+        "bullets": [
+          "Restaurant: take orders and count",
+          "Trains & Buses: print a ticket",
+          "Rescue: send help, fast"
+        ]
+      },
+      {
+        "layout": "checklist",
+        "activity": "clock",
+        "accent": "pink",
+        "eyebrow": "Numbers and time",
+        "headline": "Tick, tap <em>and count</em>",
+        "bullets": [
+          "Clock: hands and digits together",
+          "Timer: one they set themselves",
+          "Calculator: tapping and counting"
+        ]
+      },
+      {
+        "layout": "price",
+        "activity": "home",
+        "eyebrow": "One price",
+        "headline": "Pay <em>just once.</em>",
+        "bullets": [
+          "No subscription",
+          "No in-app purchases",
+          "No ads"
+        ]
+      }
+    ],
+    "caption": "No monthly fee hiding in the small print 🎁\n\nKidPad is £2.99, paid once. That's all nine activities: drawing, camera, phone, restaurant, trains and buses, rescue, clock, timer and calculator.\n\nThere's no subscription to remember to cancel, nothing to buy inside the app and no ads. It works offline on iPhone, iPad and Android, and settings sit behind a grown-up PIN.\n\nHandy if there's a new tablet waiting under the tree this year.\n\nSwipe through, then find it via the link in bio.",
+    "first_comment": "#kidpad #kidsapps #nosubscription #preschoollearning #toddleractivities #learningthroughplay #pretendplay #ukparents #christmasgiftsforkids #parentingtips #toddlermum",
+    "alt": [
+      "KidPad home screen on a phone with the headline Nine activities, one small price and the words Swipe to see what's inside",
+      "Purple checklist headed Paint, snap and chat: Drawing for no-mess finger-painting, Camera with its own gallery, Phone for pretend calls",
+      "Orange checklist headed Serve, travel and rescue: Restaurant, Trains and Buses, and Rescue activities",
+      "Pink checklist headed Tick, tap and count: Clock, Timer and Calculator activities",
+      "Price card showing £2.99 with the headline Pay just once, and ticks for no subscription, no in-app purchases, no ads"
+    ]
+  },
+  "story": {
+    "slides": [
+      {
+        "layout": "question",
+        "activity": "home",
+        "accent": "green",
+        "emoji": "🧾",
+        "headline": "How many kids' app subscriptions do you pay for?",
+        "body": "Have a count up..."
+      },
+      {
+        "layout": "price",
+        "activity": "home",
+        "eyebrow": "KidPad",
+        "headline": "Ours is <em>zero.</em>",
+        "bullets": [
+          "£2.99 once",
+          "All nine activities",
+          "Nothing else to buy"
+        ]
+      }
+    ],
+    "alt": [
+      "Green card asking How many kids' app subscriptions do you pay for? with the words Have a count up",
+      "KidPad price card showing £2.99 with the headline Ours is zero, and ticks for £2.99 once, all nine activities, nothing else to buy"
+    ]
+  }
+}
