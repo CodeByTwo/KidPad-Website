@@ -1,0 +1,44 @@
+{
+ "id": "2026-12-06",
+ "pillar": "conversation starter",
+ "feed": {
+  "kind": "single",
+  "slides": [
+   {
+    "layout": "question",
+    "activity": "phone",
+    "accent": "teal",
+    "emoji": "☎️",
+    "headline": "Who gets the first pretend phone call?",
+    "body": "Granny, the dog or Father Christmas? Tell us 👇"
+   }
+  ],
+  "caption": "Ring ring! Who's on the line? ☎️\n\nIn KidPad's Phone activity, little ones tap the buttons and make all the pretend calls they like. There are no real numbers, so nobody gets an accidental call from a toddler.\n\nAt this time of year the most popular contact might just be the North Pole. Who does your little one ring first: a grandparent, a favourite teddy or someone else entirely?\n\nTell us in the comments. We'd love to hear who's on speed dial.",
+  "first_comment": "#kidpad #pretendplay #toddlerlife #kidsapps #playbasedlearning #preschoolactivities #ukmums #imaginativeplay #parentingtips #learningthroughplay",
+  "alt": [
+   "Teal card with a phone emoji asking who gets the first pretend phone call: Granny, the dog or Father Christmas"
+  ]
+ },
+ "story": {
+  "slides": [
+   {
+    "layout": "tablet",
+    "activity": "drawing",
+    "eyebrow": "Drawing",
+    "headline": "Sunday painting, <em>zero mess</em>",
+    "body": "Paint a house, a tree, a rainbow. No wipes needed."
+   },
+   {
+    "layout": "tip",
+    "activity": "drawing",
+    "emoji": "🎨",
+    "headline": "Then try it <em>for real</em>",
+    "body": "Copy their screen picture with crayons on paper."
+   }
+  ],
+  "alt": [
+   "KidPad's Drawing activity on an iPad, headline Sunday painting, zero mess",
+   "Tip card with a palette emoji: then try it for real, copy their screen picture with crayons on paper"
+  ]
+ }
+}
