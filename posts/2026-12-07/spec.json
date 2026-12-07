@@ -1,0 +1,70 @@
+{
+ "id": "2026-12-07",
+ "pillar": "play idea",
+ "feed": {
+  "kind": "reel",
+  "caption": "Got a jar of loose change? You've got a café ☕\n\nOpen the Restaurant in KidPad and let your little one take your order. Everything on the menu is between £1 and £3: snacks, drinks and fruit.\n\nThen pay with real coins. Count them out together, one, two, three, and let them hand back your change (generous change is very much allowed).\n\nIt's counting, taking turns and a bit of pretend-play chat, all at the kitchen table on a grey Monday.\n\nKidPad is £2.99 once, link in bio.",
+  "first_comment": "#kidpad #playideas #rainydayactivities #learningthroughplay #pretendplay #earlylearning #toddleractivities #kidsapps #ukparents #imaginativeplay #parentingtips",
+  "alt": ["Short video: a yellow card asks Got a jar of loose change?, then KidPad's Restaurant activity on a tablet with the words Open the pretend café, then a tip card saying Pay with real coins, ending on the KidPad logo."]
+ },
+ "reel": {
+  "scenes": [
+   {
+    "layout": "question",
+    "activity": "restaurant",
+    "accent": "yellow",
+    "emoji": "☕",
+    "headline": "Got a jar of loose change?",
+    "body": "Here's a rainy-day game.",
+    "duration": 2.6
+   },
+   {
+    "layout": "tablet",
+    "activity": "restaurant",
+    "eyebrow": "Restaurant",
+    "headline": "Open the <em>pretend café</em>",
+    "body": "Snacks, drinks and fruit, all £1 to £3.",
+    "duration": 3.0
+   },
+   {
+    "layout": "tip",
+    "activity": "restaurant",
+    "emoji": "👛",
+    "eyebrow": "Play idea",
+    "headline": "Pay with <em>real coins</em>",
+    "body": "Count out the pounds together.",
+    "duration": 3.2
+   },
+   {
+    "layout": "endcard",
+    "activity": "home",
+    "headline": "KidPad",
+    "duration": 2.5
+   }
+  ]
+ },
+ "story": {
+  "slides": [
+   {
+    "layout": "question",
+    "activity": "calculator",
+    "accent": "purple",
+    "emoji": "🔢",
+    "headline": "What's the biggest number they know?",
+    "body": "Tap it out together."
+   },
+   {
+    "layout": "spotlight",
+    "activity": "calculator",
+    "eyebrow": "Calculator",
+    "headline": "Tap, tap, <em>count!</em>",
+    "body": "Early numbers, one big button at a time.",
+    "emoji": "➕"
+   }
+  ],
+  "alt": [
+   "Purple card with the question What's the biggest number they know? and the words Tap it out together.",
+   "KidPad Calculator activity on a phone with the headline Tap, tap, count! and the words Early numbers, one big button at a time."
+  ]
+ }
+}
