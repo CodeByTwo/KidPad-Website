@@ -1,0 +1,80 @@
+{
+  "id": "2026-12-08",
+  "pillar": "activity spotlight",
+  "feed": {
+    "kind": "carousel",
+    "slides": [
+      {
+        "layout": "spotlight",
+        "activity": "clock",
+        "accent": "teal",
+        "eyebrow": "Activity spotlight",
+        "headline": "What's the time, <em>little one?</em>",
+        "body": "Swipe to meet the Clock.",
+        "emoji": "🕰️"
+      },
+      {
+        "layout": "tablet",
+        "activity": "clock",
+        "accent": "teal",
+        "eyebrow": "Hands and digits",
+        "headline": "Two clocks, <em>side by side</em>",
+        "body": "A clock face right next to the digital time."
+      },
+      {
+        "layout": "tip",
+        "activity": "clock",
+        "accent": "yellow",
+        "emoji": "🥣",
+        "headline": "Make it <em>part of the day</em>",
+        "body": "Spot breakfast time, bath time and bedtime together."
+      },
+      {
+        "layout": "checklist",
+        "activity": "clock",
+        "accent": "teal",
+        "eyebrow": "The Clock in KidPad",
+        "headline": "Tick-tock, <em>no rush</em>",
+        "bullets": [
+          "Clock face and digital time together",
+          "Works fully offline",
+          "No ads, nothing to buy inside",
+          "Settings behind a grown-up PIN"
+        ]
+      }
+    ],
+    "caption": "\"Is it time yet?\" 🕰️\n\nThe Clock is one of the nine activities in KidPad. It shows a proper clock face and the digital time side by side, so little ones can see both ways of telling the time at once.\n\nTry pointing it out at the moments that matter to them: breakfast, bath, bedtime, or how long until Grandma arrives.\n\nIt works offline, with no ads and nothing to buy, and the grown-up settings are PIN-locked.\n\nSwipe through, then find KidPad via the link in bio.",
+    "first_comment": "#kidpad #learningthetime #earlylearning #preschoolactivities #toddlerlife #kidsapps #playbasedlearning #parentinguk #screentimedoneright #imaginativeplay",
+    "alt": [
+      "KidPad Clock activity on a phone with the headline What's the time, little one? and the words Swipe to meet the Clock",
+      "KidPad Clock activity on an iPad showing a clock face beside the digital time, with the headline Two clocks, side by side",
+      "Yellow tip card with a cereal bowl emoji, headline Make it part of the day, and the words Spot breakfast time, bath time and bedtime together",
+      "Teal checklist headed Tick-tock, no rush: clock face and digital time together, works fully offline, no ads and nothing to buy inside, settings behind a grown-up PIN"
+    ]
+  },
+  "story": {
+    "slides": [
+      {
+        "layout": "question",
+        "activity": "clock",
+        "accent": "coral",
+        "emoji": "🐺",
+        "headline": "What's the time, Mr Wolf?",
+        "body": "Do they know the answer yet?"
+      },
+      {
+        "layout": "spotlight",
+        "activity": "clock",
+        "accent": "teal",
+        "eyebrow": "KidPad Clock",
+        "headline": "Check it <em>together</em>",
+        "body": "Clock face and digital time, side by side.",
+        "emoji": "⏰"
+      }
+    ],
+    "alt": [
+      "Coral card with a wolf emoji asking What's the time, Mr Wolf? with the words Do they know the answer yet?",
+      "KidPad Clock activity on a phone with the headline Check it together and the words Clock face and digital time, side by side"
+    ]
+  }
+}
