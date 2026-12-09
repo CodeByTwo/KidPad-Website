@@ -1,0 +1,72 @@
+{
+ "id": "2026-12-09",
+ "pillar": "conversation starter",
+ "feed": {
+  "kind": "reel",
+  "caption": "Fire engine, ambulance or police car? 🚒\n\nIn KidPad's Rescue activity, a callout comes in and your little one picks who to send. Then it's lights on, siren on, and off they go.\n\nWe'd love to know which one gets tapped first in your house. Is it always the fire engine? Does the police car never get a look in?\n\nTell us in the comments, and if your little one has a favourite siren noise, we'd like to hear about that too.\n\nKidPad is £2.99 once, link in bio.",
+  "first_comment": "#kidpad #pretendplay #toddlerlife #imaginativeplay #kidsapps #preschoollearning #learningthroughplay #ukmums #playbasedlearning #toddleractivities #emergencyvehicles",
+  "alt": ["Short video: an orange card asks Fire engine, ambulance or police car?, then KidPad's Rescue activity on a phone with the words A callout! Who will they send?, then a spotlight saying Lights on, siren on, ending on the KidPad logo with Tell us in the comments."]
+ },
+ "reel": {
+  "scenes": [
+   {
+    "layout": "question",
+    "activity": "rescue",
+    "accent": "orange",
+    "emoji": "🚒",
+    "headline": "Fire engine, ambulance or police car?",
+    "body": "Which do they pick first?",
+    "duration": 2.8
+   },
+   {
+    "layout": "spotlight",
+    "activity": "rescue",
+    "eyebrow": "Rescue",
+    "headline": "A callout! <em>Who will they send?</em>",
+    "body": "Little ones choose the vehicle.",
+    "emoji": "🚑",
+    "duration": 3.0
+   },
+   {
+    "layout": "spotlight",
+    "activity": "rescue",
+    "eyebrow": "Rescue",
+    "headline": "Lights on, <em>siren on</em>",
+    "body": "Then off to save the day.",
+    "emoji": "🚓",
+    "duration": 3.0
+   },
+   {
+    "layout": "endcard",
+    "activity": "home",
+    "headline": "KidPad",
+    "body": "Tell us in the comments!",
+    "duration": 2.5
+   }
+  ]
+ },
+ "story": {
+  "slides": [
+   {
+    "layout": "question",
+    "activity": "home",
+    "accent": "teal",
+    "emoji": "👆",
+    "headline": "Little thumbs keep leaving the app?",
+    "body": "There's a fix for that."
+   },
+   {
+    "layout": "tip",
+    "activity": "home",
+    "emoji": "🔒",
+    "eyebrow": "Peace of mind",
+    "headline": "Try <em>Guided Access</em>",
+    "body": "Or App Pinning. Guides at kidpad.app."
+   }
+  ],
+  "alt": [
+   "Teal card with the question Little thumbs keep leaving the app? and the words There's a fix for that.",
+   "Tip card with a padlock emoji and the headline Try Guided Access, with the words Or App Pinning. Guides at kidpad.app."
+  ]
+ }
+}
