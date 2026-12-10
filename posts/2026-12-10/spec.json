@@ -1,0 +1,48 @@
+{
+  "id": "2026-12-10",
+  "pillar": "seasonal",
+  "feed": {
+    "kind": "single",
+    "slides": [
+      {
+        "layout": "spotlight",
+        "activity": "drawing",
+        "accent": "green",
+        "eyebrow": "Christmas card season",
+        "emoji": "🎄",
+        "headline": "All the festive art, <em>none of the glitter</em>",
+        "body": "Finger-paint a tree, a star or a snowman. Nothing to wipe up."
+      }
+    ],
+    "caption": "Christmas card season, minus the glitter on the sofa until March.\n\nKidPad's Drawing activity is finger-painting with no mess: little ones can paint a wonky tree, a big yellow star or a very round snowman, then start again with a fresh page.\n\nIt's lovely for a dark afternoon when the paints feel like too much. And if they're keen, it's a great warm-up before making real cards together 🎄\n\nFully offline, no ads, nothing to buy inside. £2.99 once, link in bio.",
+    "first_comment": "#kidpad #christmascrafts #toddlerart #kidsapps #preschoolactivities #learningthroughplay #pretendplay #ukparents #toddlermum #rainydayactivities #earlylearning",
+    "alt": [
+      "Green card headed All the festive art, none of the glitter, with a Christmas tree emoji and the line finger-paint a tree, a star or a snowman, nothing to wipe up, beside KidPad's Drawing activity on a phone"
+    ]
+  },
+  "story": {
+    "slides": [
+      {
+        "layout": "question",
+        "activity": "timer",
+        "accent": "orange",
+        "emoji": "🙋",
+        "headline": "\"It's MY turn!\"",
+        "body": "Sound familiar?"
+      },
+      {
+        "layout": "tip",
+        "activity": "timer",
+        "accent": "teal",
+        "eyebrow": "Play tip",
+        "emoji": "⏳",
+        "headline": "Set it, <em>swap at zero</em>",
+        "body": "Let them set KidPad's visual timer and watch for their turn."
+      }
+    ],
+    "alt": [
+      "Orange card with a hand-up emoji and the headline It's MY turn! and the words sound familiar?",
+      "Teal tip card with an hourglass emoji and the headline Set it, swap at zero, suggesting children set KidPad's visual timer and watch for their turn"
+    ]
+  }
+}
