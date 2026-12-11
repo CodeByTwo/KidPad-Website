@@ -1,0 +1,80 @@
+{
+ "id": "2026-12-11",
+ "pillar": "peace of mind",
+ "feed": {
+  "kind": "reel",
+  "caption": "Ever handed over your phone and held your breath? 😬\n\nWe made KidPad so you don't have to. There are no ads and no in-app purchases, so there's nothing to tap that takes them somewhere you didn't expect.\n\nNo accounts or logins either. Open it and play.\n\nIt works fully offline, it doesn't collect personal data, and the settings sit behind a PIN, so you choose which activities show.\n\nJust nine pretend-play activities and a calmer handover. £2.99 once, link in bio.",
+  "first_comment": "#kidpad #screentimedoneright #noads #kidsapps #toddleractivities #preschoollearning #pretendplay #ukparents #parentingtips #playbasedlearning #toddlermum",
+  "alt": ["Short video: a coral card asks Ever handed over your phone and held your breath?, then KidPad's Calculator on a phone with the words No ads. No shop., then Trains & Buses with No logins. Just play., then a checklist saying Calm for you, too: fully offline, no personal data collected, PIN-locked settings, ending on the KidPad logo."]
+ },
+ "reel": {
+  "scenes": [
+   {
+    "layout": "question",
+    "activity": "home",
+    "accent": "coral",
+    "emoji": "😬",
+    "headline": "Ever handed over your phone and held your breath?",
+    "body": "We built KidPad for that moment.",
+    "duration": 3.0
+   },
+   {
+    "layout": "spotlight",
+    "activity": "calculator",
+    "eyebrow": "Peace of mind",
+    "headline": "No ads. <em>No shop.</em>",
+    "body": "No adverts and no in-app purchases.",
+    "emoji": "🚫",
+    "duration": 2.8
+   },
+   {
+    "layout": "spotlight",
+    "activity": "transport",
+    "eyebrow": "Peace of mind",
+    "headline": "No logins. <em>Just play.</em>",
+    "body": "No accounts and nothing to sign up for.",
+    "emoji": "🔑",
+    "duration": 2.8
+   },
+   {
+    "layout": "checklist",
+    "activity": "drawing",
+    "headline": "Calm for <em>you, too</em>",
+    "bullets": ["Fully offline", "No personal data collected", "PIN-locked settings"],
+    "duration": 3.0
+   },
+   {
+    "layout": "endcard",
+    "activity": "home",
+    "headline": "KidPad",
+    "body": "Made with care for little hands",
+    "cta": "£2.99 once · link in bio",
+    "duration": 2.5
+   }
+  ]
+ },
+ "story": {
+  "slides": [
+   {
+    "layout": "question",
+    "activity": "home",
+    "accent": "purple",
+    "emoji": "🎅",
+    "headline": "What's top of their Christmas list?",
+    "body": "Tell us below!"
+   },
+   {
+    "layout": "tip",
+    "activity": "drawing",
+    "emoji": "🖍️",
+    "eyebrow": "Play idea",
+    "headline": "Draw the <em>wish list</em>",
+    "body": "Finger-paint it in Drawing, no mess."
+   }
+  ],
+  "alt": [
+   "Purple card with a Santa emoji asking What's top of their Christmas list? and the words Tell us below!",
+   "Tip card with a crayon emoji and the headline Draw the wish list, with the words Finger-paint it in Drawing, no mess."
+  ]
+ }
+}
