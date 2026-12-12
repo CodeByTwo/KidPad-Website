@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-12",
+  "pillar": "play idea",
+  "feed": {
+    "kind": "carousel",
+    "slides": [
+      {
+        "layout": "spotlight",
+        "activity": "rescue",
+        "accent": "blue",
+        "eyebrow": "Stuck indoors?",
+        "headline": "Three games for <em>a rainy Saturday</em>",
+        "body": "Swipe for ideas to play together.",
+        "emoji": "☔"
+      },
+      {
+        "layout": "tip",
+        "activity": "rescue",
+        "eyebrow": "Idea 1",
+        "emoji": "🧸",
+        "headline": "Teddy needs <em>an ambulance!</em>",
+        "body": "Send help in Rescue, then patch teddy up on the sofa."
+      },
+      {
+        "layout": "tip",
+        "activity": "phone",
+        "eyebrow": "Idea 2",
+        "emoji": "🎅",
+        "headline": "Ring <em>the North Pole</em>",
+        "body": "Pretend calls only, so they can chat to anyone they like."
+      },
+      {
+        "layout": "tip",
+        "activity": "calculator",
+        "eyebrow": "Idea 3",
+        "emoji": "🛒",
+        "headline": "Open a <em>toy shop</em>",
+        "body": "Price up the toys and tap out the totals together."
+      },
+      {
+        "layout": "checklist",
+        "activity": "home",
+        "accent": "green",
+        "eyebrow": "Grown-up bits",
+        "headline": "Rainy day, <em>sorted</em>",
+        "bullets": [
+          "Works fully offline",
+          "No ads to tap by mistake",
+          "Settings behind a PIN"
+        ]
+      }
+    ],
+    "caption": "Rain on the windows and a whole Saturday to fill? ☔\n\nThree little games to play together:\n\nTeddy's poorly. Send an ambulance in Rescue, then do the bandaging on the sofa.\n\nRing the North Pole. KidPad's phone only makes pretend calls, so they can chat to anyone they like.\n\nOpen a toy shop. Line up a few toys, give them prices and tap out the totals on the calculator.\n\nIt all works offline, with no ads and no accounts.\n\nSave this for the next wet weekend, and find KidPad via the link in bio.",
+    "first_comment": "#kidpad #rainydayactivities #indoorplay #pretendplay #imaginativeplay #playideas #toddleractivities #preschoolactivities #kidsapps #parentingtips #ukparents #playbasedlearning",
+    "alt": [
+      "KidPad Rescue screen on a phone with an umbrella emoji and the headline Three games for a rainy Saturday, with the words Swipe for ideas to play together",
+      "Tip card with a teddy bear emoji: Idea 1, Teddy needs an ambulance! Send help in Rescue, then patch teddy up on the sofa",
+      "Tip card with a Father Christmas emoji: Idea 2, Ring the North Pole. Pretend calls only, so they can chat to anyone they like",
+      "Tip card with a shopping trolley emoji: Idea 3, Open a toy shop. Price up the toys and tap out the totals together",
+      "Green checklist headed Rainy day, sorted, with ticks for works fully offline, no ads to tap by mistake, settings behind a PIN, beside the KidPad home screen"
+    ]
+  },
+  "story": {
+    "slides": [
+      {
+        "layout": "question",
+        "activity": "transport",
+        "accent": "teal",
+        "emoji": "🎟️",
+        "headline": "Seaside or the Zoo?",
+        "body": "Where would yours buy a ticket to?"
+      },
+      {
+        "layout": "spotlight",
+        "activity": "transport",
+        "emoji": "🚌",
+        "headline": "Ticket printed. <em>Off we go!</em>",
+        "body": "Pretend trips in Trains & Buses."
+      }
+    ],
+    "alt": [
+      "Teal card with a ticket emoji asking Seaside or the Zoo? Where would yours buy a ticket to?",
+      "KidPad Trains and Buses screen on a phone with a bus emoji and the headline Ticket printed. Off we go! Pretend trips in Trains and Buses"
+    ]
+  }
+}
